@@ -1,4 +1,8 @@
 # Drive Ready – AI Agents | One Person Company (OPC) Initiative
+Roll Number: 24P32A4228
+Name: S.Bhargavi
+Program: Drive Ready – AI Agents | One Person Company (OPC) Initiative
+Branch / Year: Computer Science Engineering, III Year
 
 This repository contains the supplied Day 1–Day 6 learning notebooks and a README for each day. The work is organized into one folder per day.
 
